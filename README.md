@@ -1,5 +1,4 @@
-cat > README.md << 'EOF'
-# 🚀 Sentiment Analyzer - Single File Version
+# 🚀 Sentiment Analyzer -
 
 Complete sentiment analysis app in ONE Python file!
 
